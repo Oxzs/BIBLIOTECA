@@ -1,0 +1,9 @@
+{
+  "JwtSettings": {
+    "Issuer": "LabExamenIssuer",
+    "Audience": "LabExamenAudience",
+    "SecretKey": "ChangeThis_UseAStrongSecretKey_InProduction",
+    "ExpiryMinutes": 60
+  }
+}
+

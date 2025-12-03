@@ -1,0 +1,15 @@
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\bin\Release\net9.0\LabExamen.Application.deps.json
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\bin\Release\net9.0\LabExamen.Application.dll
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\bin\Release\net9.0\LabExamen.Application.pdb
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\bin\Release\net9.0\LabExamen.Domain.dll
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\bin\Release\net9.0\LabExamen.Domain.pdb
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.csproj.AssemblyReference.cache
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.AssemblyInfoInputs.cache
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.AssemblyInfo.cs
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.csproj.CoreCompileInputs.cache
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExame.5B46F993.Up2Date
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.dll
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\refint\LabExamen.Application.dll
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\LabExamen.Application.pdb
+C:\DesarrolloAPPS\labexamen\LabExamen.Application\obj\Release\net9.0\ref\LabExamen.Application.dll

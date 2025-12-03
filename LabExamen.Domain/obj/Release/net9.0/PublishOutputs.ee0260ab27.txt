@@ -1,0 +1,3 @@
+C:\DesarrolloAPPS\labexamen\publish\LabExamen.Domain.dll
+C:\DesarrolloAPPS\labexamen\publish\LabExamen.Domain.deps.json
+C:\DesarrolloAPPS\labexamen\publish\LabExamen.Domain.pdb
